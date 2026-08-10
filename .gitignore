@@ -1,0 +1,13 @@
+Library/
+Temp/
+Obj/
+Builds/
+*.userprefs
+*.csproj
+*.sln
+.vs/
+.idea/
+UserSettings/
+Logs/
+*.apk
+*.log
